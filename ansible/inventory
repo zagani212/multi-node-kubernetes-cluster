@@ -1,0 +1,5 @@
+[master]
+13.38.216.177 ansible_user=ubuntu ansible_ssh_private_key_file=../keys/key 
+[workers]
+51.44.5.17 ansible_user=ubuntu ansible_ssh_private_key_file=../keys/key
+52.47.95.65 ansible_user=ubuntu ansible_ssh_private_key_file=../keys/key
